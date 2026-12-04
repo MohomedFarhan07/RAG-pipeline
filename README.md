@@ -1,1 +1,0 @@
-npx tsx src/indexing.ts

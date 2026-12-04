@@ -3,12 +3,16 @@ import { createEmbeddings } from "./createEmbeddings.js";
 import { retrieveChunks } from "./retrieveChunks.js";
 import { generateResponse } from "./generateResponse.js";
 
-const query = "When and where was sam altman born?";
+const query = "Who built Anthropic";
 
 const [ embedding ] = await createEmbeddings([query]);
 
-
+// vector search - cosine similarity
 const releventChunks = await retrieveChunks(embedding);
+
+// Key word search - BM25
+
+// RRF
 
 const context = buildContext(releventChunks)
 

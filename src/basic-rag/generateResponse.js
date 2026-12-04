@@ -11,7 +11,7 @@ export async function generateResponse(userQuery, context) {
       {
         role: "system",
         content: `You are a helpful AI assistant that answers questions using given user query and context.
-        If the answer is not in the context then please politely say that the knowledge base does not have an answer.
+        If the answer is not in the context then please politely say that the knowledge base does not have an answer and also don't give any source info or references.
         DO NOT EVER ANSWER OUT OF CONTEXT.
         Write the answer in basic plain english.
         Along with the answer, Always give information about the file and paragraph where the answer exist, this information is available in the context.

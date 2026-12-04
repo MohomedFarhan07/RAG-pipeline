@@ -2,10 +2,11 @@ import { loadDocuments } from "./loadDocuments.js";
 import { chunkDocument } from "./chunkDocument.js";
 import { createEmbeddings } from "./createEmbeddings.js";
 import { storeEmbeddings } from "./storeEmbeddings.js";
+import { DOCUMENT_PATHS } from "./config.js";
 
-await indexDocuments("./src/docs/sam.txt");
-await indexDocuments("./src/docs/musk.txt");
-await indexDocuments("./src/docs/dario.txt");
+for(const filePath of DOCUMENT_PATHS) {
+  await indexDocuments(filePath);
+}
 
 async function indexDocuments(filePath) {
   // Load document
